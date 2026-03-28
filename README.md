@@ -88,7 +88,7 @@ CargoPlacement
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/Scat55/CargoGrid-.git
+git clone https://github.com/Scat55/CargoGrid.git
 cd CargoGrid
 
 # Backend
